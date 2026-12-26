@@ -42,7 +42,7 @@ all of these are from simulation or cad and not from a real robot
 
 ## parts
 
-every part with its price and link is in [BOM.csv](BOM.csv) it comes to 184.01 usd with the filament and tools but without shipping the main ones are
+every part with its price and link is in [BOM.csv](BOM.csv) it comes to 206.69 usd with the filament and tools but without shipping the main ones are
 
 | part | how many | job |
 |---|:---:|---|

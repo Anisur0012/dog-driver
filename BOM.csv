@@ -1,6 +1,6 @@
 component,quantity,purpose,purchase_link,price_usd
-mg996r servo 180 degree,8,lift and knee joints - 2 in each leg,https://robu.in/product/towardpro-mg996r-digital-high-torque-servo-motor/,4.40
-mg90s metal gear servo 180 degree,4,swings each leg left and right,https://robu.in/product/mg90s-9g-servo-metal-gear/,2.80
+mg996r servo 180 degree,8,lift and knee joints - 2 in each leg - from amazon bcz the ones i got from robu were mixed and some were cheap copies and the amazon ones are genuine,https://www.amazon.in/MG996R-Digital-Metal-Torque-Servo/dp/B0H6JFZYNV,6.81
+mg90s metal gear servo 180 degree,4,swings each leg left and right - from amazon bcz the ones i got from robu were mixed and some were cheap copies and the amazon ones are genuine,https://www.amazon.in/MG90S-Metal-Servo-Motor-Tower-Degree/dp/B09831DL27,3.65
 bo gear motor 100 rpm dual shaft,4,spins the wheels in car mode,https://robu.in/product/100-rpm-dual-shaft-bo-motor-straight/,0.73
 bo motor wheel 65mm,4,wheels for car mode - cad has 69mm so measure before printing,https://robu.in/product/robot-smart-car-wheel-tyre-bo-motor/,0.27
 esp32 30 pin board,2,1 in the robot and 1 in the remote,https://robocraze.com/products/nodemcu-32-wifi-bluetooth-esp32-development-board30-pin,4.67
@@ -50,4 +50,4 @@ petg filament 1kg black,1,all the printed parts,https://robu.in/product/esun-pet
 soldering kit with multimeter,1,soldering iron and multimeter and wire cutter,https://robu.in/product/soldering-kit-with-multimeter-intermediate-8-in-1/,9.63
 allen key set 1.5 to 10mm,1,for all the allen bolts,https://robu.in/product/10-in-1-metric-combination-hexagonal-key-allen-wrench-1-5mm-2mm-2-5mm-3mm-3-5mm-4mm-5mm-6mm-8mm-10mm/,1.42
 precision screwdriver set,1,small screws of servos and boards,https://robocraze.com/products/gripx-precision-screwdriver-set,2.84
-total,,,,184.01
+total,,,,206.69
