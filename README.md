@@ -14,7 +14,7 @@ it walks like a dog then folds its legs one at a time and drives like a car and 
 | one leg | the body | the remote |
 |:---:|:---:|:---:|
 | ![one leg and its sockets](docs/journal/leg_v3_sockets.png) | ![inside the body](docs/journal/body_inside.png) | ![remote with the dog and car switch](docs/journal/remote_slide_switch.png) |
-| [fixing the leg](JOURNAL.md#december-25-2026-fixing-the-leg-so-it-works-when-printed) | [making the body](JOURNAL.md#december-25-2026-making-the-body-and-putting-4-legs-on-it) | [making the remote](JOURNAL.md#december-26-2026-making-the-remote) |
+| [fixing the leg](JOURNAL.md#december-25-2026-making-the-servo-shaft-hold-the-leg) | [making the body](JOURNAL.md#december-25-2026-making-the-body) | [making the remote](JOURNAL.md#december-26-2026-making-the-remote) |
 
 ## how it works
 
