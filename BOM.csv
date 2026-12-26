@@ -1,0 +1,42 @@
+component,quantity,purpose,purchase_link,price_usd
+mg996r servo 180 degree,8,lift and knee joints - 2 in each leg,https://robu.in/product/towardpro-mg996r-digital-high-torque-servo-motor/,4.40
+mg90s metal gear servo 180 degree,4,swings each leg left and right,https://robu.in/product/mg90s-9g-servo-metal-gear/,2.80
+bo gear motor 100 rpm dual shaft,4,spins the wheels in car mode,https://robu.in/product/100-rpm-dual-shaft-bo-motor-straight/,0.73
+bo motor wheel 65mm,4,wheels for car mode - cad has 69mm so measure before printing,https://robu.in/product/robot-smart-car-wheel-tyre-bo-motor/,0.27
+esp32 30 pin board,2,1 in the robot and 1 in the remote,https://robocraze.com/products/nodemcu-32-wifi-bluetooth-esp32-development-board30-pin,4.67
+pca9685 servo board,1,controls all 12 servos,https://robu.in/product/16-channel-12-bit-pwmservo-driver-i2c-interface-pca9685-arduino-raspberry-pi/,2.68
+tb6612fng motor driver,1,runs the 4 wheel motors,https://robu.in/product/motor-driver-tb6612fng-module-performance-ultra-small-volume-3-pi-matching-performance-ultra-l298n/,1.53
+3s 1800mah lipo battery,1,main battery of the robot,https://robu.in/product/orange-11-1v-1800mah-3s-30c-lipo-battery-pack-xt60-connector/,18.72
+12a step down buck converter,1,battery to 6v for servos - set to 6v with multimeter before connecting,https://robu.in/product/dc-dc-buck-converter-step-down-power-supply-module/,2.90
+xt60 male wire 12awg,1,robot side plug for the battery,https://robu.in/product/safeconnect-xt-60-male-12awg-25cm-connector-pigtail-cable/,1.38
+asw-20d switch 12v 20a,1,power switch of the robot - needs a 12mm round hole,https://robu.in/product/asw-20d-12v-led-light-car-modificator-switch-red-light/,1.24
+rocker switch 21 x 15 mm,1,power switch of the remote,https://robu.in/product/6a-250v-ac-spst-on-off-rocker-switch/,0.18
+joystick module,2,left and right stick on the remote,https://robocraze.com/products/joystick-module,0.53
+slide switch ss12f15,1,changes dog mode and car mode on the remote,https://robu.in/product/ss12f15g5-shou-han-direct-insert-300ma-single-pole-double-throw-spdt-50v-5-thousand-times-plugin-slide-switches-rohs/,0.03
+lm2596 step down module,1,remote battery to 5v for esp32 - set to 5v before connecting,https://robocraze.com/products/lm2596-dc-dc-buck-module,0.68
+3 x 18650 battery holder,1,holds the remote cells,https://robu.in/product/black-plastic-storage-box-case-holder-battery-3-x-18650-cell-box-without-cover/,0.29
+18650 cell 2600mah,3,powers the remote,https://robocraze.com/products/3-7v-2600mah-18650-battery,1.71
+625zz bearing pack of 4,2,leg swing joint - 2 in each leg,https://robu.in/product/radial-ball-bearing-625zz-for-3d-printer-robot-4pcs/,0.85
+623zz bearing,8,other side of lift and knee joints - 2 in each leg,https://robocraze.com/products/radial-ball-bearing-623zz-for-3d-printer,0.27
+m5 x 50 allen bolt,4,swing joint bolt - 1 in each leg,https://omrook.com/ss-allen-bolt-m5-x-50mm-dia-5mm-length-50mm-stainless-steel-ss202-socket-head-cap-screws/,0.08
+m5 hex nut,4,for the swing bolt,https://omrook.com/ms-m5-hex-nut-zink-plated-dia-5mm-white/,0.01
+m4 x 16 allen bolt pack of 25,1,joins the legs to the body,https://robu.in/product/easymech-ss304-m4-x-16-mm-socket-head-cap-allen-bolt-25-pcs/,0.53
+m4 lock nut pack of 25,1,for the leg to body bolts,https://robu.in/product/easymech-m4-ms-nyloc-nut-25pcs/,0.53
+m3 x 8 screw pack of 50,1,feet and body lid and battery holder,https://robu.in/product/easymech-ss-304-pan-philips-head-m3-x-8-mm-bolt-25-pcs/,0.64
+m3 x 10 bolt and nut set of 12,1,bearing bolts in lift and knee and body tray,https://robu.in/product/easymech-set-m3-x-10mm-socket-head-cap-allen-bolt-nut-12-pcs/,1.88
+m3 x 12 allen bolt,4,remote lid,https://omrook.com/ss-allen-bolt-m3-x-12mm-dia-3mm-length-12mm-stainless-steel-ss202-socket-head-cap-screws/,0.02
+m3 x 16 allen bolt,16,thigh and shin plates,https://omrook.com/ss-allen-bolt-m3-x-16mm-dia-3mm-length-16mm-stainless-steel-ss202-socket-head-cap-screws/,0.02
+m3 x 30 screw pack of 20,1,holds the gear motors,https://robu.in/product/ss-304-pan-philips-head/,0.85
+m3 hex nut pack of 50,1,for m3 bolts,https://robu.in/product/easymech-m3-ss-hex-nut-50-pcs/,0.74
+m2.5 x 6 screw pack of 25,1,holds the boards and joysticks,https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m2-5-x-6-mm-bolt-25-pcs-2/,0.74
+16awg silicone wire kit,1,battery and servo power wires,https://robu.in/product/pro-range-16awg-silicone-wire-kit-5colors-x-4m20m/,12.48
+22awg silicone wire kit,1,wheel motor wires and remote wires,https://robu.in/product/pro-range-22awg-silicone-wire-kit-5colors-x-5m25m/,7.42
+female to female jumper wires,1,signal wires between the boards,https://robu.in/product/10cm-female-female-breadboard-jumper-dupont-2-54mm-1p-1p-cable-40-pcs/,0.48
+imax b3 lipo charger,1,charges the 3s lipo,https://robu.in/product/b3ac-compact-balance-charger-2s-3s-lipo/,3.76
+18650 charger 2 slot,1,charges the remote cells,https://robu.in/product/tomo-v6-2-dual-usb-2-slots-battery-intelligent-charger-for-aa-aaa-18650-17650-16340-14500-10500-batteries-black/,4.42
+lipo voltage checker with buzzer,1,low battery alarm,https://robu.in/product/lipo-battery-voltage-checker-1s-8s-with-buzzer/,1.60
+micro usb cable,1,uploads code to the esp32,https://robu.in/product/micro-usb-a-to-micro-b-cable-120cm/,0.53
+heat shrink kit,1,covers the solder joints,https://robu.in/product/31-heat-shrink-tube-kit-139pcs-triple-protection/,3.43
+solder wire 50g,1,soldering the wires,https://robu.in/product/solder-wire-1-00mm-50gm/,3.23
+zip ties 100mm pack,1,holding the cables,https://robu.in/product/nylon-cable-zip-ties-100mm-100pcs-bag-1-bag/,0.33
+total,,,,143.77
