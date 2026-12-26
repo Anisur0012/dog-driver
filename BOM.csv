@@ -22,7 +22,7 @@ m5 x 50 allen bolt,4,swing joint bolt - 1 in each leg,https://omrook.com/ss-alle
 m5 hex nut,4,for the swing bolt,https://omrook.com/ms-m5-hex-nut-zink-plated-dia-5mm-white/,0.01
 m4 x 16 allen bolt pack of 25,1,joins the legs to the body,https://robu.in/product/easymech-ss304-m4-x-16-mm-socket-head-cap-allen-bolt-25-pcs/,0.53
 m4 lock nut pack of 25,1,for the leg to body bolts,https://robu.in/product/easymech-m4-ms-nyloc-nut-25pcs/,0.53
-m3 x 8 screw pack of 50,1,feet and body lid and battery holder,https://robu.in/product/easymech-ss-304-pan-philips-head-m3-x-8-mm-bolt-25-pcs/,0.64
+m3 x 8 screw pack of 50,1,feet and body lid,https://robu.in/product/easymech-ss-304-pan-philips-head-m3-x-8-mm-bolt-25-pcs/,0.64
 m3 x 10 bolt and nut set of 12,1,bearing bolts in lift and knee and body tray,https://robu.in/product/easymech-set-m3-x-10mm-socket-head-cap-allen-bolt-nut-12-pcs/,1.88
 m3 x 12 allen bolt,4,remote lid,https://omrook.com/ss-allen-bolt-m3-x-12mm-dia-3mm-length-12mm-stainless-steel-ss202-socket-head-cap-screws/,0.02
 m3 x 16 allen bolt,16,thigh and shin plates,https://omrook.com/ss-allen-bolt-m3-x-16mm-dia-3mm-length-16mm-stainless-steel-ss202-socket-head-cap-screws/,0.02
@@ -39,4 +39,15 @@ micro usb cable,1,uploads code to the esp32,https://robu.in/product/micro-usb-a-
 heat shrink kit,1,covers the solder joints,https://robu.in/product/31-heat-shrink-tube-kit-139pcs-triple-protection/,3.43
 solder wire 50g,1,soldering the wires,https://robu.in/product/solder-wire-1-00mm-50gm/,3.23
 zip ties 100mm pack,1,holding the cables,https://robu.in/product/nylon-cable-zip-ties-100mm-100pcs-bag-1-bag/,0.33
-total,,,,143.77
+m3 x 6 allen bolt,4,remote battery holder - m3 x 8 is too long there,https://omrook.com/ss-allen-bolt-m3-x-6mm-dia-3mm-length-6mm-stainless-steel-ss202-socket-head-cap-screws/,0.02
+m2 x 6 bolt and nut set of 12,1,slide switch of the remote - only 2 are used,https://robu.in/product/easymech-m2-x-6mm-socket-head-cap-allen-bolt-nut/,2.57
+mini blade fuse holder with 12awg wire,1,on the lipo plus wire - 20a max,https://www.indiamart.com/proddetail/automotive-inline-blade-fuse-holder-for-mini-blade-fuse-25887194730.html,0.86
+15a mini blade fuse,2,goes in the fuse holder - 1 is spare,https://robu.in/product/15a-small-car-insert-fuse-for-safe-automotive-circuit-protection/,0.20
+lipo strap 20cm x 20mm,2,holds the lipo in the body - 1 at each end,https://robu.in/product/20cm-lipo-battery-strap-belt-reusable-cable-tie-wrap/,0.62
+double sided foam tape,1,holds the motor driver,https://quartzcomponents.com/products/white-sponge-double-sided-acrylic-foam-adhesive-tapes,0.25
+thread glue loctite 242 50ml,1,stops the bearing bolt nuts from opening,https://www.flipkart.com/loctite-242-adhesive/p/itmewmgjybmrjhh6,7.50
+petg filament 1kg black,1,all the printed parts,https://robu.in/product/esun-petg-1-75mm-3d-printing-filament-1kg-solid-black/,13.45
+soldering kit with multimeter,1,soldering iron and multimeter and wire cutter,https://robu.in/product/soldering-kit-with-multimeter-intermediate-8-in-1/,9.63
+allen key set 1.5 to 10mm,1,for all the allen bolts,https://robu.in/product/10-in-1-metric-combination-hexagonal-key-allen-wrench-1-5mm-2mm-2-5mm-3mm-3-5mm-4mm-5mm-6mm-8mm-10mm/,1.42
+precision screwdriver set,1,small screws of servos and boards,https://robocraze.com/products/gripx-precision-screwdriver-set,2.84
+total,,,,184.01
